@@ -14,6 +14,22 @@
       "processing": "User-supplied; copied as-is (mono 24kHz MP3 48kbps)"
     },
     {
+      "file": "you-did-it.mp3",
+      "title": "You Did It",
+      "source": "User-supplied you-did-it.mp3",
+      "bytes": 11232,
+      "sha256": "e340111bf1c70b59fe807c45b883219b837b1fb25a000593f06336db5134ab6c",
+      "processing": "User-supplied; copied as-is (mono 24kHz MP3 48kbps)"
+    },
+    {
+      "file": "nice-one.mp3",
+      "title": "Nice One",
+      "source": "User-supplied nice-one.mp3",
+      "bytes": 11232,
+      "sha256": "365ec08651331e97e0c86062e0a9ce70a5ae15ad5bcd227d19895e2e19e0f2f3",
+      "processing": "User-supplied; copied as-is (mono 24kHz MP3 48kbps)"
+    },
+    {
       "file": "aah.mp3",
       "title": "Ahh",
       "creator": "freesound_community",
